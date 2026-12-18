@@ -1,8 +1,41 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# TestNG output
+test-output/
+temp-testng-customsuite.xml
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Logs & screenshots
+*.log
+screenshots/
+reports/
+
 # OS generated files
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Temporary logs
-*.log
-temp-testng-customsuite.xml
