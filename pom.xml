@@ -8,6 +8,8 @@
     <groupId>com.student</groupId>
     <artifactId>StudentRegistrationAutomation</artifactId>
     <version>0.0.1-SNAPSHOT</version>
+    <name>Student Registration Automation</name>
+    <description>Automated UI test suite for the DemoQA Student Registration Practice Form using Java, Selenium WebDriver, TestNG, and Maven.</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
